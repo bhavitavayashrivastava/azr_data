@@ -1,0 +1,6 @@
+customer_id,name,email,city,updated_at,tag_line,salary
+C001,Amit Sharma,amit@gmail.com,Indore,2024-01-01 10:00:00,double_insight,10000
+C002,Neha Verma,neha@gmail.com,Bhopal,2024-01-01 11:00:00,raw insoluble,25000
+C003,Rahul Singh,rahul@gmail.com,Delhi,2024-01-01 12:00:00,raw ,150000
+C004,Pooja Gupta,pooja@gmail.com,Mumbai,2024-01-01 13:00:00,tech,32000
+C005,Arjun Mehta,arjun@gmail.com,Pune,2024-01-01 14:00:00,feedo,46222
